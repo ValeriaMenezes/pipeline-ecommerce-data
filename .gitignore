@@ -1,0 +1,42 @@
+# -----------------------------
+# 1. Dados (Volumes do Docker)
+# -----------------------------
+# Ignora todos os arquivos dentro de data, mas mantém as pastas
+data/landing/*
+data/archive/*
+!data/landing/.gitkeep
+!data/archive/.gitkeep
+
+# -----------------------------
+# 2. Logs do Airflow
+# -----------------------------
+logs/*
+!logs/.gitkeep
+
+# -----------------------------
+# 3. Caches e Compilados do Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# -----------------------------
+# 4. Ambientes Virtuais (Caso crie localmente)
+# -----------------------------
+venv/
+.venv/
+env/
+
+# -----------------------------
+# 5. IDEs e Sistema Operacional
+# -----------------------------
+.vscode/
+.idea/
+.DS_Store
+
+# -----------------------------
+# 6. Spark (Arquivos temporários locais)
+# -----------------------------
+derby.log
+metastore_db/
